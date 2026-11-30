@@ -1,2 +1,6 @@
 # Pizza-Rush
-A Game for PizzaBurg
+
+Make and Cut the pizza in 30 seconds, before the customer leaves!
+
+A Game for PizzaBurg.
+
